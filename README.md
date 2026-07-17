@@ -24,11 +24,6 @@ A browser-based weather app that fetches real-time weather data for any city usi
 
 > ⚠️ The live demo requires you to add your own API key (see Setup below).
 
-## Screenshot
-
-> Add a screenshot here:
-> `![Weather App Screenshot](./screenshot.png)`
-
 ## Getting Started
 
 ### 1. Get a free API key
@@ -57,7 +52,7 @@ const apiKey = "YOUR_API_KEY_HERE"
 1. Type any city name into the search box
 2. Press **Enter** or click **Search**
 3. Live weather data loads instantly from OpenWeatherMap
-4. Your last searched city is saved — it reloads automatically next visit
+4. Your last searched city is saved | it reloads automatically next visit
 
 ## Project Structure
 

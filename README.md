@@ -16,7 +16,7 @@ A browser-based weather app that fetches real-time weather data for any city usi
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
-- [OpenWeatherMap API](https://openweathermap.org/api) — free tier, no credit card required
+- [OpenWeatherMap API](https://openweathermap.org/api) | free tier, no credit card required
 
 ## Demo
 

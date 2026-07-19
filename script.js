@@ -74,4 +74,4 @@ searchBtn.addEventListener("click", function () {
     }
 
     getWeather(cityName);
-})
+});

@@ -18,12 +18,6 @@ A browser-based weather app that fetches real-time weather data for any city usi
 - JavaScript (Vanilla)
 - [OpenWeatherMap API](https://openweathermap.org/api) | free tier, no credit card required
 
-## Demo
-
-🔗 [Live Demo](https://awaishussainsoomro.github.io/weatherApp/)
-
-> ⚠️ The live demo requires you to add your own API key (see Setup below).
-
 ## Getting Started
 
 ### 1. Get a free API key
@@ -33,8 +27,8 @@ A browser-based weather app that fetches real-time weather data for any city usi
 
 ### 2. Clone the repository
 ```bash
-git clone https://github.com/awaishussainsoomro/weatherApp.git
-cd weatherApp
+git clone https://github.com/awaishussainsoomro/weather-app.git
+cd weather-app
 ```
 
 ### 3. Add your API key
